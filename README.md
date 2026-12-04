@@ -28,7 +28,7 @@ Kodi kiểm tra file cấu hình này khi add-on chạy. APK Android TV tải l�
 
 ## Cài đặt
 
-- Android TV: tải [`cobetv-1.3.0-remote.apk`](downloads/cobetv-1.3.0-remote.apk) rồi cài đè lên bản 1.0.1. Bản này giữ nguyên chữ ký và dữ liệu của app cũ.
+- Android TV: tải [APK 1.3.1](https://github.com/TNB88/cobephim-kodi/releases/download/android-v1.3.1/cobetv_1.3.1_playerfix_github.apk) rồi cài đè lên bản cùng package/chữ ký cũ. Không cần gỡ app; bản này giữ dữ liệu và có kênh cập nhật GitHub.
 - Kodi: tải [`plugin.video.cobephim-1.3.1.zip`](downloads/plugin.video.cobephim-1.3.1.zip), sau đó vào Kodi → Tiện ích → Cài đặt từ tập tin zip. Danh sách phim bộ được xếp từ tập 1 tăng dần.
 
-APK giữ nguyên màn hình kích hoạt của ứng dụng gốc. Khi nguồn mặc định chỉ là trang nhúng, app tự tìm server khác của cùng tập có luồng HLS/MP4 để phát trực tiếp.
+APK giữ nguyên cơ chế kích hoạt hiện có. Khi nguồn mặc định chỉ là trang nhúng hoặc không tương thích, app thử server khác của cùng tập có luồng HLS/MP4. Một số máy chủ có thể còn lỗi DNS hoặc không có nguồn native phù hợp.
