@@ -1,6 +1,15 @@
 # Cô Bé Phim cho Kodi và Android TV
 
-Add-on Kodi 1.3.1 và APK Android TV 1.3.0 duyệt, phát phim từ Cô Bé Phim. Cả hai hỗ trợ cấu hình tên miền từ xa qua GitHub.
+Add-on Kodi và APK Android TV duyệt, phát phim từ Cô Bé Phim. Cả hai hỗ trợ cấu hình tên miền từ xa qua GitHub.
+
+## Android TV 1.3.1 — sửa player và cập nhật APK
+
+- [Tải APK Android TV 1.3.1](https://github.com/TNB88/cobephim-kodi/releases/tag/android-v1.3.1).
+- Sửa cách đọc player mới, giữ chữ ký và kích hoạt của bản 1.3.0.
+- Từ 1.3.1, app có thông báo cập nhật qua [android-update.json](android-update.json).
+- Bản cũ cần cài 1.3.1 một lần. Những bản sau tăng versionCode, ký cùng khóa, đưa APK vào Release rồi cập nhật JSON.
+- App chỉ tải khi người dùng đồng ý, kiểm tra checksum/package/chữ ký và dùng trình cài Android.
+- [Hướng dẫn phát hành và giới hạn nguồn](ANDROID_UPDATE_GUIDE.txt).
 
 ## Đổi tên miền từ xa
 
